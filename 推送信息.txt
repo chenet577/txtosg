@@ -1,0 +1,6 @@
+数据推送：
+MQ地址60.190.94.98:5672（推送方需要提供白名单IP）
+账号 datavor
+密码 dataPass@123
+队列名 使用 LAMS.LGTX（由推送声明创建）
+virtual host  使用 wz
